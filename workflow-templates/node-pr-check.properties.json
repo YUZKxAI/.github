@@ -1,0 +1,5 @@
+{
+  "name": "Node.js PR Check",
+  "description": "Validate formatting, tests, typechecks, and production build on pull requests using YUZKxAI shared Node.js CI.",
+  "categories": ["JavaScript", "TypeScript", "Continuous integration"]
+}
