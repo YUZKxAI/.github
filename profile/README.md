@@ -17,6 +17,7 @@ Structured index of AI research papers, open-source agent repositories, and agen
 | Repository | Purpose | 说明 |
 | --- | --- | --- |
 | [`YUZKxAI/YUZKxAI.github.io`](https://github.com/YUZKxAI/YUZKxAI.github.io) | Public portal deployed to `https://yuzk.ai` (Astro 5, React 19, TypeScript, Tailwind CSS v4) | 公开主站源码，部署至 `https://yuzk.ai` |
+| [`YUZKxAI/yuzk-mcp`](https://github.com/YUZKxAI/yuzk-mcp) | Single-binary Rust MCP server (`rmcp`) and CLI for YUZK.AI | Rust 单二进制 MCP Server 与 CLI 工具 |
 | [`YUZKxAI/design-system`](https://github.com/YUZKxAI/design-system) | Light-first UI/UX tokens, typography, and component foundations | 浅色优先 UI/UX 设计令牌、排版与组件规范 |
 | [`YUZKxAI/.github`](https://github.com/YUZKxAI/.github) | Organization profile, security policy, and shared GitHub Actions templates | 组织主页、安全策略与共享 GitHub Actions 工作流模板 |
 
